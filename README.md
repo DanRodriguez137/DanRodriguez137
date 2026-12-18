@@ -1,16 +1,30 @@
-## Hi there 👋
+# Sup, I'm DanRodriguez137 🛰️
 
-<!--
-**DanRodriguez137/DanRodriguez137** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer · Trying out new frameworks
 
-Here are some ideas to get you started:
+### Tech I use
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python & pandas
+- Perl
+- TypeScript
+- Rust & Linux
+- OCaml
+- Scala
+- HTML & CSS
+
+### Right now
+
+- 📍 Around Chennai
+- 🧪 Exploring debugging
+- 📚 Learning Kotlin and C#
+
+### When I'm not coding
+
+- Enjoys origami and drums
+- Weekends are for side projects and long walks
+
+### Quick intro
+
+- 📍 Based in Chennai
+- 🗣️ Learning Malay
+- 💬 Ask me about distributed systems
